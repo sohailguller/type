@@ -12,23 +12,23 @@ A rebuild of shoptypehair.com, page by page. Nothing here is connected to the li
 
 The test scripts use `@sparticuz/chromium` for a headless cloud sandbox. Locally you can swap `executablePath` for Playwright's own Chromium (`npx playwright install chromium`).
 
-## Homepage (take 8)
+## Homepage (take 9)
 
-Modeled section by section on Blind Barber's homepage, all light:
+All light, wording carried over from the live shoptypehair.com homepage and clay page:
 
-1. Full-bleed product hero, no text, links to the shop row.
-2. "Shop Type": three cards on a studio tile, outline "Add - $price" buttons.
-3. Contained photo banner with the logo mark and a white button.
-4. Two splits: how to use, and about.
-5. A note from Mylz (his real quote).
-6. FAQ on a #f7f7f7 band.
-7. Footer with TikTok, Instagram and YouTube icons (TikTok first).
+1. Hero: "Fusion is here." headline, live subline and buttons, three specs, then a customer portrait and the clay over the spray.
+2. "Pick your Fusion.": pack, clay (Mango / Rouge swatch, Rouge sold out), spray, with compare-at prices.
+3. "On our customers.": four customer photos from the live clay page (`client-1` to `client-5`, now the 640px originals).
+4. "Styles it. Strengthens it.": the three parts and the Fusion vs typical stylers table.
+5. How to use, photo banner, "Why we built Fusion.", Mylz's quote, ambassadors, FAQ, footer.
 
-Design tokens: Schibsted Grotesk, ink #141414, mute #6b6b6b, rule #e3e3e3, tile #ebeae6, square corners, 48px uppercase buttons.
+Design tokens: Schibsted Grotesk (400, 500, 800), ink #141414, mute #6b6b6b, rule #e3e3e3, tile #ebeae6, mango #f2b31c as the only accent, square corners, 48px buttons.
 
 ## Rules from review
 
 - No dark sections, no stock or AI-looking images.
+- Sentence case only: no all-caps text, no kicker labels above headings.
+- None of the live site's AI renders. Only the packshots and the real customer and shop photos.
 - No captions like "real clients, cut and styled by..." and no social links under headings. Socials live in the footer only.
 
 ## Next
