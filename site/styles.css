@@ -1,0 +1,175 @@
+/* Type Hair, take 8. Grammar from blindbarber.com (computed styles read Dec 8):
+   one grotesk family, ink #141414 on white, square corners, 1px ink outline buttons,
+   centered product names, product tiles on a flat studio gray. Spacing on an 8pt scale. */
+:root{
+ --ink:#141414;--mute:#6b6b6b;--rule:#e3e3e3;--bg:#fff;--tile:#ebeae6;
+ --s1:8px;--s2:16px;--s3:24px;--s4:32px;--s6:48px;--s8:64px;--s12:96px;
+ --pad:var(--s4);--max:1440px;
+ --font:"Schibsted Grotesk",Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{font:400 16px/24px var(--font);color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+ul{list-style:none}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+h1{font-size:48px;line-height:52px;font-weight:500;letter-spacing:-.96px}
+h2{font-size:32px;line-height:40px;font-weight:500;letter-spacing:-.32px}
+h3{font-size:16px;line-height:24px;font-weight:500}
+h1,h2{text-wrap:balance}
+
+/* announcement + header */
+.bar{background:var(--ink);color:#fff;font-size:12px;line-height:32px;text-align:center;letter-spacing:.12px}
+.hdr{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--rule);height:80px;padding:0 var(--pad);display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
+.nav{display:flex;gap:var(--s4)}
+.nav a,.cartbtn{font-size:12px;line-height:16px;font-weight:500;text-transform:uppercase;letter-spacing:.24px}
+.nav a:hover,.cartbtn:hover{text-decoration:underline;text-underline-offset:4px}
+.logo img{height:32px;width:auto}
+.tools{justify-self:end}
+.cartbtn{background:none;border:0;cursor:pointer;padding:var(--s1) 0}
+
+/* buttons: one shape, two fills */
+.btn{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 var(--s4);border:1px solid var(--ink);background:var(--ink);color:#fff;font-size:12px;font-weight:500;letter-spacing:.24px;text-transform:uppercase;cursor:pointer;transition:background-color .175s linear,color .175s linear}
+.btn:hover{background:#fff;color:var(--ink)}
+.btn.line{background:transparent;color:var(--ink)}
+.btn.line:hover{background:var(--ink);color:#fff}
+.btn:disabled{opacity:.5;cursor:default}
+.link{white-space:nowrap;font-size:12px;font-weight:500;text-transform:uppercase;letter-spacing:.24px;text-decoration:underline;text-underline-offset:4px}
+
+
+.btn.inv{background:#fff;color:var(--ink);border-color:#fff}
+.btn.inv:hover{background:transparent;color:#fff}
+.eyebrow{font-size:12px;line-height:16px;font-weight:500;text-transform:uppercase;letter-spacing:.24px}
+
+/* hero: blindbarber.com's opener, one full-bleed product shot, no words, the whole image links to the shop */
+.hero{display:block;background:#eceae6}
+.hero img{width:100%;height:clamp(420px,calc(100vh - 112px),760px);object-fit:cover;object-position:50% 70%}
+
+/* shop row: centered head, three cards on the studio tile, outline add buttons with the price */
+.carousel{max-width:1216px;margin:0 auto;padding:var(--s12) var(--pad) 0}
+.c-head{text-align:center;margin-bottom:var(--s6)}
+.c-head p{margin-top:var(--s1);color:var(--mute)}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s3)}
+.product{text-align:center;display:flex;flex-direction:column}
+.tile{display:block;background:var(--tile);aspect-ratio:1;overflow:hidden}
+.tile img{width:100%;height:100%;object-fit:cover}
+.product h3{margin-top:var(--s2)}
+.product h3 a:hover{text-decoration:underline;text-underline-offset:4px}
+.sub{color:var(--mute);font-size:14px;line-height:24px}
+.product .btn{width:100%;margin-top:var(--s2)}
+
+/* banner: a contained photo with the mark, a line and a white button on it */
+.banner{position:relative;max-width:1216px;margin:var(--s12) auto 0;padding:0 var(--pad)}
+.banner>img{width:100%;height:clamp(420px,46vw,620px);object-fit:cover;object-position:50% 40%}
+.banner::after{content:"";position:absolute;inset:0 var(--pad);background:rgba(20,20,20,.38);pointer-events:none}
+.banner-copy{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;padding:0 var(--s6)}
+.banner-copy .mark{height:40px;width:auto;margin-bottom:var(--s3)}
+.banner-copy h2{font-size:40px;line-height:44px;letter-spacing:-.8px}
+.banner-copy p{margin:var(--s1) 0 var(--s4)}
+
+/* splits: centered copy on the left half, photo on the right half */
+.split{max-width:1216px;margin:var(--s12) auto 0;padding:0 var(--pad);display:grid;grid-template-columns:1fr 1fr;align-items:center}
+.split-copy{text-align:center;max-width:440px;justify-self:center;padding:var(--s6) var(--s3)}
+.split-copy h2{margin-top:var(--s2)}
+.split-copy p:not(.eyebrow){margin:var(--s2) 0 var(--s4);color:var(--mute)}
+.split-pic{aspect-ratio:4/5;overflow:hidden;background:var(--tile)}
+.split-pic img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+
+/* a note from the founder */
+.note-from{max-width:880px;margin:var(--s12) auto 0;padding:var(--s6) var(--pad) 0;text-align:center;border-top:1px solid var(--rule)}
+.note-from .mark{height:28px;width:auto;margin:0 auto var(--s4)}
+.note-from .q{font-size:28px;line-height:38px;letter-spacing:-.4px;margin-top:var(--s3);text-wrap:balance}
+.note-from footer{margin-top:var(--s3);color:var(--mute);font-size:14px}
+
+/* questions on a light gray band */
+.faq{background:#f7f7f7;margin-top:var(--s12);padding:var(--s12) var(--pad)}
+.faq h2{text-align:center;margin-bottom:var(--s6)}
+.faq .acc{max-width:760px;margin:0 auto}
+
+.acc details{border-top:1px solid var(--rule)}
+.acc details:last-child{border-bottom:1px solid var(--rule)}
+.acc summary{list-style:none;cursor:pointer;padding:var(--s3) var(--s6) var(--s3) 0;position:relative;font-weight:500}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary::after{content:"";position:absolute;right:4px;top:32px;width:12px;height:1px;background:var(--ink);box-shadow:none}
+.acc summary::before{content:"";position:absolute;right:9.5px;top:26.5px;width:1px;height:12px;background:var(--ink);transition:transform .2s ease}
+.acc details[open] summary::before{transform:scaleY(0)}
+.acc details>div{padding:0 var(--s6) var(--s3) 0;color:var(--mute)}
+.acc details[open]>div{animation:open .25s ease-out}
+@keyframes open{from{opacity:0}to{opacity:1}}
+
+/* footer */
+.ftr{border-top:1px solid var(--rule);padding:var(--s8) var(--pad) var(--s4);max-width:var(--max);margin:0 auto}
+.ftr-grid{display:grid;grid-template-columns:1fr 1fr 1fr 2fr;gap:var(--s4)}
+.ftr h2{font-size:20px;line-height:24px}
+.ftr h3{font-size:12px;text-transform:uppercase;letter-spacing:.24px;margin-bottom:var(--s2)}
+.ftr li+li{margin-top:var(--s1)}
+.ftr ul a{color:var(--mute)}
+.ftr ul a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.news form{display:flex;margin-top:var(--s2);max-width:440px}
+.news input{flex:1;min-width:0;height:48px;border:1px solid var(--ink);border-right:0;padding:0 var(--s2);background:#fff;border-radius:0}
+.news input::placeholder{color:var(--mute)}
+.ok{display:none;margin-top:var(--s2)}
+form.sent{display:none}
+form.sent+.ok{display:block}
+.fine{display:flex;align-items:center;justify-content:space-between;margin-top:var(--s8);padding-top:var(--s3);border-top:1px solid var(--rule);font-size:12px;color:var(--mute)}
+.fine img{height:20px;width:auto}
+.social{display:flex;align-items:center;gap:var(--s3);margin-top:var(--s4)}
+.social a{display:flex;color:var(--ink)}
+.social a:hover{opacity:.6}
+
+/* cart drawer */
+.scrim{position:fixed;inset:0;background:rgba(20,20,20,.4);opacity:0;pointer-events:none;transition:opacity .25s ease;z-index:40}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:#fff;z-index:50;transform:translateX(100%);transition:transform .3s ease;display:flex;flex-direction:column}
+.cart-open .scrim{opacity:1;pointer-events:auto}
+.cart-open .drawer{transform:none}
+.drawer-head{display:flex;justify-content:space-between;align-items:center;height:80px;padding:0 var(--s3);border-bottom:1px solid var(--rule)}
+.drawer-head h2{font-size:20px;line-height:24px}
+.x{background:none;border:0;cursor:pointer;font-size:12px;font-weight:500;text-transform:uppercase;letter-spacing:.24px;text-decoration:underline;text-underline-offset:4px}
+.items{flex:1;overflow:auto;padding:0 var(--s3)}
+.item{display:grid;grid-template-columns:72px 1fr auto;gap:var(--s2);padding:var(--s3) 0;border-bottom:1px solid var(--rule)}
+.item img{background:var(--tile)}
+.item small{display:block;color:var(--mute);font-size:14px}
+.rm{background:none;border:0;cursor:pointer;color:var(--mute);font-size:12px;text-decoration:underline;margin-top:var(--s1)}
+.empty{padding:var(--s3) 0;color:var(--mute)}
+.drawer-foot{padding:var(--s3);border-top:1px solid var(--rule)}
+.drawer-foot .sub{display:flex;justify-content:space-between;color:var(--ink);font-size:16px;margin-bottom:var(--s2)}
+.drawer-foot .btn{width:100%}
+.drawer-foot small{display:block;margin-top:var(--s2);color:var(--mute);font-size:12px;text-align:center}
+.toast{position:fixed;left:50%;bottom:var(--s4);transform:translate(-50%,16px);background:var(--ink);color:#fff;font-size:14px;padding:var(--s2) var(--s3);opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;z-index:60;max-width:calc(100% - 32px)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* image load-in, from hanzdefuko.com's lazy image style (scale 1.05 to 1, opacity .7s ease-out) */
+
+/* tablet and phone */
+@media (max-width:960px){
+ :root{--pad:var(--s2)}
+ .nav{gap:var(--s2)}
+ .nav a:nth-child(n+3){display:none}
+ .hero img{height:auto;aspect-ratio:1000/900}
+ h1{font-size:32px;line-height:40px;letter-spacing:-.64px}
+ h2{font-size:24px;line-height:32px;letter-spacing:-.24px}
+ .carousel{padding-top:var(--s8)}
+ .c-head{margin-bottom:var(--s4)}
+ .products{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(260px,72%);gap:var(--s2);overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(-1 * var(--pad));padding:0 var(--pad) var(--s1);scroll-padding:0 var(--pad);scrollbar-width:none}
+ .products::-webkit-scrollbar{display:none}
+ .product{scroll-snap-align:start}
+ .banner{margin-top:var(--s8)}
+ .banner>img{height:520px;object-position:62% 50%}
+ .banner-copy{padding:0 var(--s4)}
+ .banner-copy h2{font-size:28px;line-height:32px;letter-spacing:-.4px}
+ .split{grid-template-columns:1fr;margin-top:var(--s8)}
+ .split-pic{order:-1}
+ .split-copy{padding:var(--s4) 0 0;max-width:none}
+ .split-copy .btn{width:100%}
+ .note-from{margin-top:var(--s8)}
+ .note-from .q{font-size:22px;line-height:30px;letter-spacing:-.2px}
+ .faq{margin-top:var(--s8);padding:var(--s8) var(--pad)}
+ .faq h2{margin-bottom:var(--s4)}
+ .ftr-grid{grid-template-columns:1fr 1fr}
+ .news{grid-column:1/-1}
+ .logo img{height:28px}
+}

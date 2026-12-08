@@ -1,0 +1,8 @@
+{
+  "name": "type-hair-site-tools",
+  "private": true,
+  "dependencies": {
+    "@sparticuz/chromium": "^131.0.1",
+    "playwright": "^1.48.2"
+  }
+}
