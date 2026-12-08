@@ -61,3 +61,9 @@ addEventListener('message',e=>{
  const f=[...document.querySelectorAll('.split-vid iframe')].find(x=>x.contentWindow===e.source);
  if(f&&f.nextElementSibling.getAttribute('aria-pressed')!=='true'){tt(f,'mute');tt(f,'play')}
 });
+
+document.addEventListener('click',e=>{
+ if(!e.target.closest('.bar-x'))return;
+ document.documentElement.classList.add('no-bar');
+ try{sessionStorage.setItem('typebar','1')}catch(err){}
+});

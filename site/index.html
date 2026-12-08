@@ -14,10 +14,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<script>document.documentElement.classList.add("js")</script>
+<script>document.documentElement.classList.add("js");try{sessionStorage.getItem("typebar")&&document.documentElement.classList.add("no-bar")}catch(e){}</script>
 </head>
 <body>
-<div class="bar">30 day money back guarantee &nbsp;·&nbsp; Trusted by 50,000+ customers</div>
+<div class="bar">30 day money back guarantee &nbsp;·&nbsp; Trusted by 50,000+ customers<button class="bar-x" type="button" aria-label="Dismiss announcement">&times;</button></div>
 <header class="hdr">
  <nav class="nav" aria-label="Main">
   <a href="#shop">Shop</a><a href="#about">About</a><a href="#faq">FAQ</a>
