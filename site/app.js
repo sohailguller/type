@@ -47,3 +47,8 @@ render();
  });
 })();
 }
+/* TikTok player: keep it muted so it can autoplay and loop */
+addEventListener('message',e=>{
+ if(e.origin!=='https://www.tiktok.com'||!e.data||e.data.type!=='onPlayerReady')return;
+ ['mute','play'].forEach(type=>e.source.postMessage({type,'x-tiktok-player':true},e.origin));
+});
