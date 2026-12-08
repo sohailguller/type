@@ -47,8 +47,17 @@ render();
  });
 })();
 }
-/* TikTok player: keep it muted so it can autoplay and loop */
+/* TikTok players autoplay muted. Our button turns sound on, one video at a time. */
+const tt=(f,type)=>f.contentWindow.postMessage({type,'x-tiktok-player':true},'https://www.tiktok.com');
+function sound(btn,on){const f=btn.previousElementSibling;tt(f,on?'unMute':'mute');tt(f,'play');btn.setAttribute('aria-pressed',on);btn.textContent=on?'Sound off':'Sound on'}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('.snd');if(!b)return;
+ const on=b.getAttribute('aria-pressed')!=='true';
+ document.querySelectorAll('.snd').forEach(x=>{if(x!==b&&x.getAttribute('aria-pressed')==='true')sound(x,false)});
+ sound(b,on);
+});
 addEventListener('message',e=>{
  if(e.origin!=='https://www.tiktok.com'||!e.data||e.data.type!=='onPlayerReady')return;
- ['mute','play'].forEach(type=>e.source.postMessage({type,'x-tiktok-player':true},e.origin));
+ const f=[...document.querySelectorAll('.split-vid iframe')].find(x=>x.contentWindow===e.source);
+ if(f&&f.nextElementSibling.getAttribute('aria-pressed')!=='true'){tt(f,'mute');tt(f,'play')}
 });
