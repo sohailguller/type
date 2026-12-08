@@ -26,11 +26,6 @@ function add(id,q,btn){
 }
 document.addEventListener('click',e=>{
  const a=e.target.closest('[data-add]');if(a){e.preventDefault();add(a.dataset.add,+(a.dataset.q||1),a);return}
- const sw=e.target.closest('.sw');if(sw){
-  const card=sw.closest('.product'),rouge=sw.dataset.scent==='rouge',b=card.querySelector('[data-add]');
-  card.querySelectorAll('.sw').forEach(x=>{x.classList.toggle('on',x===sw);x.setAttribute('aria-pressed',x===sw)});
-  const img=card.querySelector('[data-clay]');img.src=rouge?'img/clay-rouge.jpg':'img/clay-mango.jpg';img.alt=rouge?'Fusion Clay in Rouge, lid off':'Fusion Clay in Mango, lid off';
-  b.disabled=rouge;b.querySelector('span').textContent=rouge?'Sold out':'Add to cart';return}
  if(e.target.closest('.cartbtn')){open();return}
  if(e.target.closest('.x')||e.target.classList.contains('scrim')){close();return}
  const r=e.target.closest('.rm');if(r){cart.splice(+r.dataset.k,1);save();render();return}

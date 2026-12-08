@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Type Hair | Fusion Clay and Fusion Spray</title>
-<meta name="claude:search" content="A preview redesign of a men's hair styling brand's homepage, laid out like a premium barbershop brand: white header with a centered wordmark, an editorial hero with the headline, a client portrait and the clay and spray, a comparison table, an ambassador block, a shop row with a working cart, a photo banner, two text-and-photo splits on how to use it and the founder, a note from the founder, FAQ and a footer with social icons.">
+<meta name="claude:search" content="A preview redesign of a men's hair styling brand's homepage, laid out like a premium barbershop brand: white header with a centered wordmark, a full-bleed light studio shot of the spray and clay, a shop row with a working cart, a photo banner, two text-and-photo splits on how to use it and the founder, a note from the founder, FAQ and a footer with social icons.">
 <meta name="description" content="Fusion Clay (48-hour hold) and Fusion Spray (texture with heat protection), both made with oat peptide, from hairstylist Mylz Miraflores. 30-day money-back guarantee.">
 <meta property="og:title" content="Type Hair: Fusion Clay and Fusion Spray">
 <meta property="og:description" content="A styling clay and a texture spray made with oat peptide, from hairstylist Mylz Miraflores.">
@@ -12,80 +12,55 @@
 <meta property="og:type" content="website">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,800;1,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
-<div class="bar"><span>30 day money back guarantee</span><span class="dot" aria-hidden="true"></span><span>Trusted by 50,000+ customers</span></div>
+<div class="bar">Every order is covered by our 30-day money-back guarantee</div>
 <header class="hdr">
  <nav class="nav" aria-label="Main">
-  <a href="#shop">Shop</a><a href="#how">How it works</a><a href="#about">About</a><a href="#faq">FAQ</a>
+  <a href="#shop">Shop</a><a href="#about">About</a><a href="#faq">FAQ</a>
  </nav>
  <a class="logo" href="index.html" aria-label="Type home"><img src="img/logo-black.svg" alt="type" width="368" height="165"></a>
  <div class="tools"><button class="cartbtn" type="button" aria-label="Open cart">Cart (<b>0</b>)</button></div>
 </header>
 
 <main>
-<section class="hero" aria-labelledby="hero-h">
- <div class="hero-copy">
-  <div>
-   <h1 id="hero-h">Fusion is <em>here.</em></h1>
-   <p class="lede">The next era of Type. Professional grade styling, engineered with peptide technology to strengthen your hair.</p>
-   <div class="ctas">
-    <a class="btn" href="#shop"><span>Shop Fusion</span></a>
-    <a class="btn line" href="#how"><span>See how it works</span></a>
-   </div>
-  </div>
-  <ul class="specs">
-   <li><b>48 hour</b>hold</li>
-   <li><b>Peptide</b>technology</li>
-   <li><b>Harsh free</b>formula</li>
-  </ul>
- </div>
- <div class="hero-face"><img src="img/client-4.jpg" alt="Customer with a textured crop and a low taper, side profile" width="640" height="1136" fetchpriority="high"></div>
- <div class="hero-goods">
-  <a href="#shop" class="good"><img src="img/clay-mango.jpg" alt="Fusion Clay in Mango, lid off" width="900" height="900"><span>Fusion Clay<i>$24.99</i></span></a>
-  <a href="#shop" class="good"><img src="img/spray.jpg" alt="Fusion Spray in Mango" width="900" height="900"><span>Fusion Spray<i>$22.99</i></span></a>
- </div>
-</section>
+<a class="hero" href="#shop" aria-label="Shop Type">
+ <img class="hero-face" src="img/client-4.jpg" alt="Customer with a textured crop and a low taper, side profile" width="640" height="1136" fetchpriority="high">
+ <img class="hero-goods" src="img/duo.jpg" alt="Type Fusion Spray and Fusion Clay in Mango on a pale gray studio background" width="900" height="900">
+</a>
 
 <section class="carousel" id="shop">
  <div class="c-head">
-  <h2>Pick your Fusion.</h2>
-  <p>Spray to build. Clay to lock. Peptide technology in both.</p>
+  <h2>Shop Type</h2>
+  <p>A texture spray and a styling clay, both made with oat peptide</p>
  </div>
  <div class="products">
   <article class="product">
-   <a class="tile" href="pack.html" data-soon><span class="tag">Full routine</span><img class="fade" src="img/duo.jpg" alt="Fusion Pack: Fusion Spray and Fusion Clay in Mango" width="900" height="900" loading="lazy"></a>
+   <a class="tile" href="pack.html" data-soon><img class="fade" src="img/duo.jpg" alt="Fusion Pack: Fusion Spray and Fusion Clay in Mango" width="900" height="900" loading="lazy"></a>
    <h3><a href="pack.html" data-soon>Fusion Pack</a></h3>
-   <p class="sub">Fusion Spray and Fusion Clay together</p>
-   <p class="price">$39.99 <s>$49.99</s></p>
-   <button class="btn" type="button" data-add="pack"><span>Add to cart</span></button>
+   <p class="sub">Spray and clay, Mango</p>
+   <button class="btn line" type="button" data-add="pack"><span>Add - $39.99</span></button>
   </article>
   <article class="product">
-   <a class="tile" href="clay.html" data-soon><span class="tag">New</span><img class="fade" src="img/clay-mango.jpg" alt="Fusion Clay in Mango, lid off" width="900" height="900" loading="lazy" data-clay></a>
+   <a class="tile" href="clay.html" data-soon><img class="fade" src="img/clay-mango.jpg" alt="Fusion Clay in Mango, lid off" width="900" height="900" loading="lazy"></a>
    <h3><a href="clay.html" data-soon>Fusion Clay</a></h3>
-   <p class="sub">48 hour hold, instant texture. 2 oz</p>
-   <div class="swatches" role="group" aria-label="Scent">
-    <button type="button" class="sw on" aria-pressed="true" data-scent="mango" style="--c:#f2b31c">Mango</button>
-    <button type="button" class="sw" aria-pressed="false" data-scent="rouge" style="--c:#c8102e">Rouge <small>Sold out</small></button>
-   </div>
-   <p class="price">$24.99 <s>$27.99</s></p>
-   <button class="btn" type="button" data-add="clay-mango"><span>Add to cart</span></button>
+   <p class="sub">Styling clay, 2 oz</p>
+   <button class="btn line" type="button" data-add="clay-mango"><span>Add - $24.99</span></button>
   </article>
   <article class="product">
-   <a class="tile" href="spray.html" data-soon><span class="tag">New</span><img class="fade" src="img/spray.jpg" alt="Fusion Spray in Mango" width="900" height="900" loading="lazy"></a>
+   <a class="tile" href="spray.html" data-soon><img class="fade" src="img/spray.jpg" alt="Fusion Spray in Mango" width="900" height="900" loading="lazy"></a>
    <h3><a href="spray.html" data-soon>Fusion Spray</a></h3>
-   <p class="sub">Effortless straight to wavy texture, with heat protection. 4 fl oz</p>
-   <p class="price">$22.99 <s>$24.99</s></p>
-   <button class="btn" type="button" data-add="spray"><span>Add to cart</span></button>
+   <p class="sub">Texture spray, 4 fl oz</p>
+   <button class="btn line" type="button" data-add="spray"><span>Add - $22.99</span></button>
   </article>
  </div>
 </section>
 
-<section class="wear" aria-labelledby="wear-h">
- <h2 id="wear-h">On our customers.</h2>
+<section class="wear">
+ <div class="c-head"><h2>On our customers</h2></div>
  <div class="wear-row">
   <img class="fade" src="img/client-3.jpg" alt="Customer with thick dark waves and a mid taper" width="640" height="1141" loading="lazy">
   <img class="fade" src="img/client-2.jpg" alt="Customer with a curly mullet and a drop fade" width="640" height="1149" loading="lazy">
@@ -94,87 +69,47 @@
  </div>
 </section>
 
-<section class="how" id="how">
- <div class="how-copy">
-  <h2>Styles it. Strengthens it.</h2>
-  <dl class="parts">
-   <div><dt>Professional grade styling</dt><dd>Instant texture and a hold that lasts all day.</dd></div>
-   <div><dt>Peptide technology</dt><dd>The active you know from skincare, engineered into a styler.</dd></div>
-   <div><dt>One step</dt><dd>No compromise between hair that looks good and hair that stays healthy.</dd></div>
-  </dl>
- </div>
- <table class="vs">
-  <caption class="sr">Type Fusion compared with typical stylers</caption>
-  <thead><tr><th scope="col"><span class="sr">Feature</span></th><th scope="col">Fusion</th><th scope="col">Typical stylers</th></tr></thead>
-  <tbody>
-   <tr><th scope="row">Texture and hold that lasts</th><td class="y">Yes</td><td>No</td></tr>
-   <tr><th scope="row">Strengthens while styling</th><td class="y">Yes</td><td>No</td></tr>
-   <tr><th scope="row">Peptide technology</th><td class="y">Yes</td><td>No</td></tr>
-   <tr><th scope="row">Harsh free formula</th><td class="y">Yes</td><td>No</td></tr>
-   <tr><th scope="row">Made for straight to wavy hair</th><td class="y">Yes</td><td>No</td></tr>
-  </tbody>
- </table>
-</section>
-
-<section class="split">
- <div class="split-copy">
-  <h2>Spray to build. Clay to lock.</h2>
-  <ol class="steps">
-   <li><b>Spray</b>Mist through damp or dry hair and scrunch for texture. It protects against heat if you blow dry.</li>
-   <li><b>Clay</b>Warm a fingertip between your palms and work it from roots to ends. Holds for up to 48 hours.</li>
-  </ol>
-  <a class="btn line" href="pack.html" data-soon><span>Get both in the pack</span></a>
- </div>
- <div class="split-pic"><img class="fade" src="img/cut-4.jpg" alt="Black and white side profile of a client with a textured, swept fringe" width="577" height="721" loading="lazy"></div>
-</section>
-
 <section class="banner">
  <img class="fade" src="img/work-flow.jpg" alt="Two clients in the chair at the shop, one with long textured hair" width="1200" height="666" loading="lazy">
  <div class="banner-copy">
   <img class="mark" src="img/logo-white.svg" alt="" width="368" height="165">
-  <h2>Professional grade styling. At home.</h2>
-  <p>Designed behind the chair by hairstylist Mylz Miraflores</p>
-  <a class="btn inv" href="#shop"><span>Shop Fusion</span></a>
+  <h2>Designed behind the chair</h2>
+  <p>By hairstylist Mylz Miraflores</p>
+  <a class="btn inv" href="pack.html" data-soon><span>Shop the pack</span></a>
  </div>
 </section>
 
-<section class="split flip" id="about">
+<section class="split" id="how">
  <div class="split-copy">
-  <h2>Why we built Fusion.</h2>
-  <p>Type started with one idea: texture, hold and a matte finish without a trip to the barbershop. Over 50,000 customers later, the shelf still looked the same. Stylers that gave up by lunch, or held all day and were harsh on hair.</p>
-  <p>So Mylz asked a different question. What if your styler did more than style? Fusion brings peptide technology into professional styling, so it holds the look and strengthens the hair under it.</p>
+  <h2>Spray to build. Clay to lock.</h2>
+  <p>Mist the spray through damp or dry hair and scrunch. Then warm a fingertip of clay and work it from roots to ends.</p>
+  <a class="btn line" href="#shop"><span>Shop both</span></a>
+ </div>
+ <div class="split-pic"><img class="fade" src="img/cut-4.jpg" alt="Black and white side profile of a client with a textured, swept fringe" width="577" height="721" loading="lazy"></div>
+</section>
+
+<section class="split" id="about">
+ <div class="split-copy">
+  <h2>Hold that lasts, hair that stays healthy</h2>
+  <p>Mylz kept seeing the same two kinds of styler: weak ones that gave up by lunch, and strong ones that were rough on hair. Fusion uses clays and waxes for hold, and oat peptide for the hair underneath.</p>
   <a class="btn line" href="about.html" data-soon><span>Our story</span></a>
  </div>
  <div class="split-pic"><img class="fade" src="img/mylz-work.jpg" alt="Mylz Miraflores styling a client's hair at the shop" width="580" height="681" loading="lazy"></div>
 </section>
 
 <blockquote class="note-from">
- <p class="q">&ldquo;I was tired of choosing between hair that looks good today and hair that stays strong and healthy.&rdquo;</p>
- <footer><img src="img/mylz.jpg" alt="" width="240" height="240" loading="lazy"><span><b>Mylz Miraflores</b>Pro hairstylist and founder of Type</span></footer>
+ <img class="mark" src="img/logo-black.svg" alt="" width="368" height="165" loading="lazy">
+ <p class="q">I was tired of choosing between hair that looks good today and hair that stays strong and healthy. The Fusion line is the answer to both.</p>
+ <footer>Mylz Miraflores</footer>
 </blockquote>
 
-<section class="amb">
- <div class="amb-pic"><img class="fade" src="img/cut-2.jpg" alt="Black and white portrait of a client with curly, textured hair" width="577" height="721" loading="lazy"></div>
- <div class="amb-copy">
-  <h2>Good hair is content. Get paid for it.</h2>
-  <ul class="perks">
-   <li>Free spray and clay, before anyone else</li>
-   <li>Your own discount code, with commission on every order</li>
-   <li>A feature on our site and in our ads</li>
-  </ul>
-  <a class="btn line" href="ambassadors.html" data-soon><span>Apply</span></a>
- </div>
-</section>
-
 <section class="faq" id="faq">
- <h2>Good to know.</h2>
+ <h2>Questions</h2>
  <div class="acc">
-  <details><summary>What is Type Fusion?</summary><div><p>The next era of Type. Professional grade styling made with peptide technology, so it styles and strengthens your hair in one step.</p></div></details>
-  <details><summary>Spray or clay, which do I need?</summary><div><p>The spray builds texture and protects against heat. The clay locks it in with a 48-hour hold. Use the spray first and the clay to finish, or either one on its own.</p></div></details>
+  <details><summary>Spray or clay, which do I need?</summary><div><p>The spray builds texture and volume and protects against heat. The clay gives texture and a 48-hour hold. Use the spray first and the clay to finish, or either one on its own.</p></div></details>
   <details><summary>What hair is it for?</summary><div><p>Fusion Spray is made for hair types 1A to 2B, straight to wavy. Fusion Clay works on any length you can style with your fingers.</p></div></details>
-  <details><summary>What sizes and scents are there?</summary><div><p>Fusion Clay is 2 oz (56 g) and comes in Mango and Rouge. Fusion Spray is 4 fl oz (118 mL) in Mango. Rouge is sold out right now.</p></div></details>
   <details><summary>What's in Fusion Clay?</summary><div><p>Beeswax, microcrystalline wax, kaolin and bentonite clays, and oat peptide (Avena sativa).</p></div></details>
-  <details><summary>What happened to the V2 Texture Spray?</summary><div><p>It has been retired to make way for Fusion. The final batch went on clearance, and there won't be a restock.</p></div></details>
+  <details><summary>What scents are there?</summary><div><p>Fusion Clay comes in Mango and Rouge. Fusion Spray comes in Mango. Rouge is sold out right now.</p></div></details>
   <details><summary>What if it doesn't work for me?</summary><div><p>Every order is covered by a 30-day money-back guarantee. Shipping is calculated at checkout.</p></div></details>
  </div>
 </section>
@@ -186,8 +121,7 @@
   <div><h3>Type</h3><ul><li><a href="about.html" data-soon>Our story</a></li><li><a href="ambassadors.html" data-soon>Ambassadors</a></li><li><a href="https://shoptypehair.com/pages/contact">Contact</a></li></ul></div>
   <div><h3>Help</h3><ul><li><a href="https://shoptypehair.com/policies/refund-policy">Refunds</a></li><li><a href="https://shoptypehair.com/policies/shipping-policy">Shipping</a></li><li><a href="https://shoptypehair.com/policies/privacy-policy">Privacy</a></li><li><a href="https://shoptypehair.com/policies/terms-of-service">Terms</a></li></ul></div>
   <div class="news">
-   <h3>Join the Type list</h3>
-   <p class="news-sub">Be the first to know about new drops and exclusive offers.</p>
+   <h3>Join our mailing list</h3>
    <form data-ok novalidate>
     <label for="n-email" class="sr">Email</label>
     <input id="n-email" type="email" required placeholder="Your email" autocomplete="email">
