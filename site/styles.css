@@ -224,3 +224,4 @@ form.sent+.ok{display:block}
 @media (min-width:700px){.split>.split-vid{justify-self:end}.split+.split>.split-vid{justify-self:start}}
 .split-vid{position:relative}
 .snd{position:absolute;left:12px;bottom:12px;height:40px;padding:0 16px;border:0;background:#fff;color:var(--ink);font-size:12px;font-weight:500;letter-spacing:.24px;text-transform:uppercase;cursor:pointer}
+.ftr .social li+li{margin-top:0}
