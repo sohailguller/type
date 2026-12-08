@@ -45,9 +45,17 @@ h1,h2{text-wrap:balance}
 .btn.inv:hover{background:transparent;color:#fff}
 .eyebrow{font-size:12px;line-height:16px;font-weight:500;text-transform:uppercase;letter-spacing:.24px}
 
-/* hero: blindbarber.com's opener, one full-bleed product shot, no words, the whole image links to the shop */
-.hero{display:block;background:#eceae6}
-.hero img{width:100%;height:clamp(420px,calc(100vh - 112px),760px);object-fit:cover;object-position:50% 70%}
+/* hero: a wall of five real customer cuts, headline and buttons over a soft bottom shade */
+.hero{position:relative;overflow:hidden;background:var(--tile)}
+.wall{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;height:clamp(560px,calc(100vh - 112px),780px)}
+.wall img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,20,20,.85) 0%,rgba(20,20,20,.5) 28%,rgba(20,20,20,0) 55%);pointer-events:none}
+.hero-copy{position:absolute;left:0;right:0;bottom:0;z-index:2;color:#fff;text-align:center;padding:0 var(--pad) var(--s8)}
+.hero h1{font-size:64px;line-height:64px;letter-spacing:-1.6px}
+.hero-copy p{margin:var(--s2) auto var(--s4);max-width:500px;color:rgba(255,255,255,.88)}
+.hero-cta{display:flex;justify-content:center;gap:var(--s2);flex-wrap:wrap}
+.btn.ghost{background:transparent;color:#fff;border-color:#fff}
+.btn.ghost:hover{background:#fff;color:var(--ink)}
 
 /* shop row: centered head, three cards on the studio tile, outline add buttons with the price */
 .carousel{max-width:1216px;margin:0 auto;padding:var(--s12) var(--pad) 0}
@@ -65,7 +73,7 @@ h1,h2{text-wrap:balance}
 /* banner: a contained photo with the mark, a line and a white button on it */
 .banner{position:relative;max-width:1216px;margin:var(--s12) auto 0;padding:0 var(--pad)}
 .banner>img{width:100%;height:clamp(420px,46vw,620px);object-fit:cover;object-position:50% 40%}
-.banner::after{content:"";position:absolute;inset:0 var(--pad);background:rgba(20,20,20,.38);pointer-events:none}
+.banner::after{content:"";position:absolute;inset:0 var(--pad);background:rgba(20,20,20,.46);pointer-events:none}
 .banner-copy{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;padding:0 var(--s6)}
 .banner-copy .mark{height:40px;width:auto;margin-bottom:var(--s3)}
 .banner-copy h2{font-size:40px;line-height:44px;letter-spacing:-.8px}
@@ -74,15 +82,15 @@ h1,h2{text-wrap:balance}
 /* splits: centered copy on the left half, photo on the right half */
 .split{max-width:1216px;margin:var(--s12) auto 0;padding:0 var(--pad);display:grid;grid-template-columns:1fr 1fr;align-items:center}
 .split-copy{text-align:center;max-width:440px;justify-self:center;padding:var(--s6) var(--s3)}
-.split-copy h2{margin-top:var(--s2)}
-.split-copy p:not(.eyebrow){margin:var(--s2) 0 var(--s4);color:var(--mute)}
+.split-copy p{margin-top:var(--s2);color:var(--mute)}
+.split-copy .btn{margin-top:var(--s4)}
 .split-pic{aspect-ratio:4/5;overflow:hidden;background:var(--tile)}
 .split-pic img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
 
 /* a note from the founder */
 .note-from{max-width:880px;margin:var(--s12) auto 0;padding:var(--s6) var(--pad) 0;text-align:center;border-top:1px solid var(--rule)}
 .note-from .mark{height:28px;width:auto;margin:0 auto var(--s4)}
-.note-from .q{font-size:28px;line-height:38px;letter-spacing:-.4px;margin-top:var(--s3);text-wrap:balance}
+.note-from .q{font-size:28px;line-height:38px;letter-spacing:-.4px;text-wrap:balance}
 .note-from footer{margin-top:var(--s3);color:var(--mute);font-size:14px}
 
 /* questions on a light gray band */
@@ -149,7 +157,18 @@ form.sent+.ok{display:block}
  :root{--pad:var(--s2)}
  .nav{gap:var(--s2)}
  .nav a:nth-child(n+3){display:none}
- .hero img{height:auto;aspect-ratio:1000/900}
+ .wall{grid-template-columns:1fr 1fr;gap:2px}
+ .wall img:nth-child(n+3){display:none}
+ .hero::after{display:none}
+ .hero{background:#fff}
+ .hero-copy{position:static;color:var(--ink);padding:var(--s4) var(--pad) var(--s2)}
+ .hero-copy p{color:var(--mute)}
+ .hero .btn.inv{background:var(--ink);color:#fff;border-color:var(--ink)}
+ .hero .btn.ghost{color:var(--ink);border-color:var(--ink)}
+ .hero h1{font-size:40px;line-height:44px;letter-spacing:-1px}
+ .hero-copy p{font-size:15px;line-height:22px;margin-bottom:var(--s3)}
+ .hero-cta .btn{flex:1 1 0;padding:0 var(--s2)}
+ .wall{height:460px}
  h1{font-size:32px;line-height:40px;letter-spacing:-.64px}
  h2{font-size:24px;line-height:32px;letter-spacing:-.24px}
  .carousel{padding-top:var(--s8)}
