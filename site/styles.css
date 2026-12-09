@@ -230,3 +230,8 @@ form.sent+.ok{display:block}
 .no-bar{--top:80px}
 .no-bar .bar{display:none}
 @media (max-width:480px){.bar{font-size:11px;padding:0 32px 0 4px;white-space:nowrap;letter-spacing:0}}
+
+/* footer sign-off: the wordmark spans the full page width */
+.ftr{padding-bottom:0;overflow:hidden}
+.ftr-mark{display:block;width:100%;height:auto;margin-top:var(--s6);margin-bottom:calc(-1 * var(--s1))}
+@media (max-width:960px){.ftr-mark{margin-top:var(--s4)}}
