@@ -264,3 +264,15 @@ form.sent+.ok{display:block}
  .cuts::-webkit-scrollbar{display:none}
  .cuts img{scroll-snap-align:start}
 }
+
+/* desktop: the headline sits beside the jar, right-aligned toward it, just left of the
+   column of lights. The photo is cropped by height, so its shown width is 2.333 x the
+   hero height (--hh) and 72% is its focal point; that puts a point at x in the photo
+   at 72% - (0.72 - x) * 2.333 * --hh. The text ends at x = 0.46, centred on the jar. */
+@media (min-width:961px){
+ .hero{--hh:max(520px,calc(100svh / 1.1 - var(--top)))}
+ .hero::after{display:none}
+ .hero-copy{left:auto;bottom:auto;top:54%;right:calc(28% + .6067 * var(--hh) + var(--s3));transform:translateY(-50%);text-align:right;padding:0}
+ .hero h1{font-size:64px;line-height:64px;letter-spacing:-1.6px}
+ .hero-cta{justify-content:flex-end}
+}
