@@ -266,9 +266,6 @@ form.sent+.ok{display:block}
 }
 
 /* hero copy: left-aligned in the dark left side of the photo, vertically centred */
-.hero-facts{display:flex;flex-wrap:wrap;margin-top:var(--s4);font-size:14px;line-height:20px;color:rgba(255,255,255,.85)}
-.hero-facts li+li{margin-left:var(--s2);padding-left:var(--s2);border-left:1px solid rgba(255,255,255,.35)}
-.hero-copy .hero-trust{margin:var(--s1) 0 0;font-size:14px;line-height:20px;color:rgba(255,255,255,.6);text-shadow:none}
 .hero-cta{gap:var(--s2);flex-wrap:wrap}
 @media (min-width:961px){
  .hero::after{background:linear-gradient(90deg,rgba(14,14,14,.55) 0%,rgba(14,14,14,.2) 35%,rgba(14,14,14,0) 55%)}
@@ -281,23 +278,8 @@ form.sent+.ok{display:block}
  .hero-copy p{color:rgba(255,255,255,.85);margin:var(--s1) 0 var(--s3)}
  .hero .btn.ghost{color:#fff;border-color:#fff}
  .hero-cta .btn{flex:1 1 0;padding:0 var(--s2);white-space:nowrap}
- .hero-facts{margin-top:var(--s3);font-size:12px}
- .hero-facts li+li{margin-left:var(--s1);padding-left:var(--s1)}
-}
+  }
 
-/* styles it, strengthens it: copy on the left, the live site's comparison on the right */
-.vs-sec{max-width:1216px;margin:var(--s12) auto 0;padding:0 var(--pad);display:grid;grid-template-columns:5fr 6fr;gap:var(--s12);align-items:center}
-.vs-copy p{margin-top:var(--s2);color:var(--mute)}
-.vs{width:100%;border-collapse:collapse}
-.vs th,.vs td{padding:var(--s2) 0;border-bottom:1px solid var(--rule);text-align:left;font-weight:400}
-.vs thead th{font-size:12px;font-weight:500;text-transform:uppercase;letter-spacing:.24px;border-bottom-color:var(--ink)}
-.vs td,.vs thead th:not(:first-child){width:22%;text-align:center}
-.vs td{color:var(--mute)}
-.vs td.y{color:var(--ink);font-weight:500}
-@media (max-width:960px){
- .vs-sec{grid-template-columns:1fr;gap:var(--s4);margin-top:var(--s8)}
- .vs{font-size:14px}
-}
 .hero-copy p{text-wrap:pretty}
 @media (min-width:961px){.hero-copy p{max-width:520px}}
 @media (max-width:960px){
