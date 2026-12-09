@@ -305,3 +305,19 @@ form.sent+.ok{display:block}
 /* hero copy waits for its entrance; shown anyway if the motion script can't load */
 .js .hero-copy>*{opacity:0}
 .motion-off .hero-copy>*{opacity:1!important;transform:none!important}
+
+/* phones, after simpletics.com: layer instead of stacking. The hero copy sits on the
+   photo over a fade, and each text section is a card overlapping its photo or video. */
+@media (max-width:960px){
+ .hero{position:relative;background:#0e0e0e}
+ .hero::after{display:block;background:linear-gradient(to top,rgba(14,14,14,.92) 0%,rgba(14,14,14,.55) 26%,rgba(14,14,14,0) 48%)}
+ .hero-copy{position:absolute;left:0;right:0;bottom:0;padding:0 var(--pad) var(--s4)}
+ .split{position:relative}
+ .split-copy{position:relative;z-index:2;margin:-72px var(--s2) 0;padding:var(--s3);background:#fff;box-shadow:0 12px 32px rgba(20,20,20,.08)}
+ .split-copy .btn{width:100%}
+ .snd{top:12px;bottom:auto}
+}
+@media (min-width:700px) and (max-width:960px){
+ .split-copy{margin:0;box-shadow:none;padding:0}
+ .snd{top:auto;bottom:12px}
+}
