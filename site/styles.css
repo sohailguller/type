@@ -287,3 +287,21 @@ form.sent+.ok{display:block}
  .hero::after{display:none}
  .hero-copy{position:static;padding:var(--s3) var(--pad) var(--s4)}
 }
+
+/* hero copy, after mowebeauty.com: a modest headline about 9% in from the left and just
+   below centre, one line of copy, one thin outline button. The photo does the work. */
+@media (min-width:961px){
+ .hero::after{display:none}
+ .hero-copy{left:9%;top:50%;transform:translateY(-25%);max-width:520px;padding:0}
+ .hero h1{font-size:40px;line-height:44px;font-weight:400;letter-spacing:-.6px}
+ .hero-copy p{margin:var(--s1) 0 var(--s3);font-size:15px;line-height:22px;max-width:440px;color:rgba(255,255,255,.88)}
+}
+.hero .btn{height:44px;padding:0 var(--s3)}
+@media (max-width:960px){
+ .hero h1{font-size:30px;line-height:34px;font-weight:400;letter-spacing:-.4px}
+ .hero-copy p{font-size:14px;line-height:21px}
+ .hero-cta .btn{flex:0 0 auto}
+}
+/* hero copy waits for its entrance; shown anyway if the motion script can't load */
+.js .hero-copy>*{opacity:0}
+.motion-off .hero-copy>*{opacity:1!important;transform:none!important}
