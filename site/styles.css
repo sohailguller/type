@@ -106,7 +106,7 @@ h1,h2{text-wrap:balance}
 .acc summary::-webkit-details-marker{display:none}
 .acc summary::after{content:"";position:absolute;right:4px;top:32px;width:12px;height:1px;background:var(--ink);box-shadow:none}
 .acc summary::before{content:"";position:absolute;right:9.5px;top:26.5px;width:1px;height:12px;background:var(--ink);transition:transform .2s ease}
-.acc details[open] summary::before{transform:scaleY(0)}
+.acc details[open] summary::before{transform:rotate(45deg)}
 .acc details>div{padding:0 var(--s6) var(--s3) 0;color:var(--mute)}
 .acc details[open]>div{animation:open .25s ease-out}
 @keyframes open{from{opacity:0}to{opacity:1}}
@@ -302,9 +302,6 @@ form.sent+.ok{display:block}
  .hero-copy p{font-size:14px;line-height:21px}
  .hero-cta .btn{flex:0 0 auto}
 }
-/* hero copy waits for its entrance; shown anyway if the motion script can't load */
-.js .hero-copy>*{opacity:0}
-.motion-off .hero-copy>*{opacity:1!important;transform:none!important}
 
 /* phones, after simpletics.com: layer instead of stacking. The hero copy sits on the
    photo over a fade, and each text section is a card overlapping its photo or video. */
@@ -321,3 +318,11 @@ form.sent+.ok{display:block}
  .split-copy{margin:0;box-shadow:none;padding:0}
  .snd{top:auto;bottom:12px}
 }
+
+/* FAQ: the plus turns into an x, and the answer slides open where the browser supports it */
+:root{interpolate-size:allow-keywords}
+.acc summary::after,.acc summary::before{transition:transform .3s cubic-bezier(.22,1,.36,1)}
+.acc details[open] summary::after{transform:rotate(45deg)}
+.acc details::details-content{block-size:0;overflow:hidden;transition:block-size .35s cubic-bezier(.22,1,.36,1),content-visibility .35s allow-discrete}
+.acc details[open]::details-content{block-size:auto}
+@media (prefers-reduced-motion:reduce){.acc summary::after,.acc summary::before,.acc details::details-content{transition:none}}
