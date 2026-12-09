@@ -104,8 +104,8 @@ h1,h2{text-wrap:balance}
 .acc details:last-child{border-bottom:1px solid var(--rule)}
 .acc summary{list-style:none;cursor:pointer;padding:var(--s3) var(--s6) var(--s3) 0;position:relative;font-weight:500}
 .acc summary::-webkit-details-marker{display:none}
-.acc summary::after{content:"";position:absolute;right:4px;top:32px;width:12px;height:1px;background:var(--ink);box-shadow:none}
-.acc summary::before{content:"";position:absolute;right:9.5px;top:26.5px;width:1px;height:12px;background:var(--ink);transition:transform .2s ease}
+.acc summary::after{content:"";position:absolute;right:4px;top:35px;width:12px;height:1px;background:var(--ink);box-shadow:none}
+.acc summary::before{content:"";position:absolute;right:9.5px;top:29.5px;width:1px;height:12px;background:var(--ink);transition:transform .2s ease}
 .acc details[open] summary::before{transform:rotate(45deg)}
 .acc details>div{padding:0 var(--s6) var(--s3) 0;color:var(--mute)}
 .acc details[open]>div{animation:open .25s ease-out}
