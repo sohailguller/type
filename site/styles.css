@@ -330,6 +330,6 @@ form.sent+.ok{display:block}
 /* customer photos on phones: the middle photo starts centred, with an equal peek of
    its neighbours on both sides, and every photo snaps to the centre */
 @media (max-width:960px){
- .cuts{position:relative;grid-auto-columns:66%;gap:8px;padding:0 17%;scroll-padding:0 17%}
+ .cuts{position:relative;grid-auto-columns:72vw;gap:8px;padding:0 14vw;scroll-padding:0 14vw}
  .cuts img{scroll-snap-align:center}
 }
