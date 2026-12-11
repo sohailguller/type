@@ -67,3 +67,9 @@ document.addEventListener('click',e=>{
  document.documentElement.classList.add('no-bar');
  try{sessionStorage.setItem('typebar','1')}catch(err){}
 });
+
+/* customer photos: on phones, start with the middle photo centred */
+(()=>{const row=document.querySelector('.cuts');if(!row)return;
+ const centre=()=>{if(matchMedia('(max-width:960px)').matches){const imgs=row.querySelectorAll('img'),m=imgs[Math.floor(imgs.length/2)];row.scrollLeft=m.offsetLeft-(row.clientWidth-m.clientWidth)/2}};
+ if(document.readyState==='complete')centre();else addEventListener('load',centre,{once:true});
+})();

@@ -326,3 +326,40 @@ form.sent+.ok{display:block}
 .acc details::details-content{block-size:0;overflow:hidden;transition:block-size .35s cubic-bezier(.22,1,.36,1),content-visibility .35s allow-discrete}
 .acc details[open]::details-content{block-size:auto}
 @media (prefers-reduced-motion:reduce){.acc summary::after,.acc summary::before,.acc details::details-content{transition:none}}
+
+/* shop row, after mowebeauty.com: a centred statement, near edge-to-edge square tiles,
+   corner tags, an outline button over the image on hover, then name, line and price */
+.carousel{max-width:none;padding:var(--s12) 20px 0}
+.c-head{max-width:960px;margin:0 auto var(--s8)}
+.c-head h2{font-size:36px;line-height:44px;letter-spacing:-.6px;font-weight:400}
+.c-head h2 span{color:var(--mute)}
+.products{grid-template-columns:repeat(4,1fr);gap:18px}
+.tile-wrap{position:relative}
+.tile img{transition:transform .6s cubic-bezier(.22,1,.36,1)}
+.tile-wrap:hover .tile img{transform:scale(1.03)}
+.tags{position:absolute;top:var(--s1);left:var(--s1);display:flex;gap:6px;pointer-events:none}
+.tag{background:#fff;color:var(--ink);font-size:11px;line-height:16px;font-weight:500;padding:3px 8px}
+.tag.dark{background:var(--ink);color:#fff}
+.quick{position:absolute;left:var(--s1);right:var(--s1);bottom:var(--s1);height:44px;background:rgba(255,255,255,.92);border:1px solid var(--ink);color:var(--ink);font-size:12px;font-weight:500;letter-spacing:.24px;text-transform:uppercase;cursor:pointer;opacity:0;transform:translateY(6px);transition:opacity .25s ease,transform .25s ease,background-color .175s linear,color .175s linear}
+.tile-wrap:hover .quick,.quick:focus-visible{opacity:1;transform:none}
+.quick:hover{background:var(--ink);color:#fff}
+.quick:disabled{cursor:default;background:rgba(255,255,255,.92);color:var(--mute);border-color:var(--rule)}
+.product h3{margin-top:var(--s2);font-size:17px;line-height:24px;font-weight:400}
+.product .sub{margin-top:2px;font-size:13px;line-height:20px}
+.product .price{margin-top:var(--s1);font-size:14px;line-height:20px}
+.product .price s{color:var(--mute);margin-right:4px}
+@media (hover:none){.quick{opacity:1;transform:none}}
+@media (max-width:1100px) and (min-width:961px){.products{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:960px){
+ .carousel{padding:var(--s8) var(--pad) 0}
+ .c-head{margin-bottom:var(--s4)}
+ .c-head h2{font-size:24px;line-height:32px;letter-spacing:-.3px}
+ .products{grid-template-columns:none;grid-auto-columns:minmax(240px,70%);gap:12px}
+}
+
+/* customer photos on phones: the middle photo starts centred, with an equal peek of
+   its neighbours on both sides, and every photo snaps to the centre */
+@media (max-width:960px){
+ .cuts{position:relative;grid-auto-columns:66%;gap:8px;padding:0 17%;scroll-padding:0 17%}
+ .cuts img{scroll-snap-align:center}
+}
